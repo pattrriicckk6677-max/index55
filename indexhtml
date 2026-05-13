@@ -1,0 +1,79 @@
+<l>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HANA</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #fce4ec, #f8bbd0, #fce4ec);
+      font-family: 'Georgia', serif;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(8px);
+      border-radius: 20px;
+      padding: 60px 50px;
+      max-width: 520px;
+      width: 90%;
+      text-align: center;
+      box-shadow: 0 8px 32px rgba(233, 30, 99, 0.1);
+    }
+
+    .name {
+      font-size: 3.5rem;
+      letter-spacing: 10px;
+      color: #c2185b;
+      margin-bottom: 10px;
+      font-weight: normal;
+    }
+
+    .divider {
+      width: 60px;
+      height: 2px;
+      background: #f48fb1;
+      margin: 0 auto 30px;
+      border-radius: 2px;
+    }
+
+    .message {
+      font-size: 1.05rem;
+      line-height: 2;
+      color: #6d4c5e;
+      margin-bottom: 40px;
+    }
+
+    .footer {
+      font-size: 0.95rem;
+      color: #ad1457;
+      letter-spacing: 2px;
+      border-top: 1px solid #f8bbd0;
+      padding-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 class="name">HANA</h1>
+    <div class="divider"></div>
+    <p class="message">
+      في بعض الأحيان يمر شخص من حياتك ويترك أثرًا من غير ما يقصد.<br /><br />
+      أنتِ من هؤلاء.<br /><br />
+      وجودك يضيف شيئًا هادئًا وجميلًا،
+      من الصعب وصفه، لكن من السهل الإحساس به.
+    </p>
+    <div class="footer">شكرًا لوجودك 🌸</div>
+  </div>
+</body>
+</html>
